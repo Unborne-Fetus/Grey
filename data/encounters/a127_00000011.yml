@@ -60,12 +60,12 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 21
         Maximum Level: 21
       Slot 10:
-        Species: SPECIES_TRAPINCH
+        Species: SPECIES_CACNEA
         Form: 0
         Minimum Level: 21
         Maximum Level: 21
       Slot 11:
-        Species: SPECIES_DWEBBLE
+        Species: SPECIES_DIGLETT
         Form: 0
         Minimum Level: 21
         Maximum Level: 21
