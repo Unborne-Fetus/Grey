@@ -2,7 +2,7 @@ MOVE_RAPID_SPIN:
 - Type: TYPE_NORMAL
 - Quality: EFFECT_NO_SPECIAL_EFFECT
 - Category: SPLIT_PHYSICAL
-- Power: 20
+- Power: 50
 - Accuracy: 100
 - Base PP: 40
 - Priority: 0
