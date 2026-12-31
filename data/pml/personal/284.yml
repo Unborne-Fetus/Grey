@@ -2,8 +2,8 @@ SPECIES_MASQUERAIN:
 - Base HP: 70
 - Base Attack: 60
 - Base Defense: 62
-- Base Speed: 60
-- Base Special Attack: 80
+- Base Speed: 80
+- Base Special Attack: 100
 - Base Special Defense: 82
 - Primary Type: TYPE_BUG
 - Secondary Type: TYPE_FLYING
