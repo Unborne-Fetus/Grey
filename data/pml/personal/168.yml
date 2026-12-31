@@ -4,7 +4,7 @@ SPECIES_ARIADOS:
 - Base Defense: 70
 - Base Speed: 40
 - Base Special Attack: 60
-- Base Special Defense: 60
+- Base Special Defense: 70
 - Primary Type: TYPE_BUG
 - Secondary Type: TYPE_POISON
 - Capture Rate: 90
