@@ -60,12 +60,12 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 59
         Maximum Level: 59
       Slot 10:
-        Species: SPECIES_WATCHOG
+        Species: SPECIES_STARLY
         Form: 0
         Minimum Level: 59
         Maximum Level: 59
       Slot 11:
-        Species: SPECIES_HERDIER
+        Species: SPECIES_SPEAROW
         Form: 0
         Minimum Level: 59
         Maximum Level: 59
@@ -116,12 +116,12 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 67
         Maximum Level: 67
       Slot 9:
-        Species: SPECIES_HERDIER
+        Species: SPECIES_TYROGUE
         Form: 0
         Minimum Level: 67
         Maximum Level: 67
       Slot 10:
-        Species: SPECIES_WATCHOG
+        Species: SPECIES_DODUO
         Form: 0
         Minimum Level: 67
         Maximum Level: 67
@@ -187,7 +187,7 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 59
         Maximum Level: 59
       Slot 11:
-        Species: SPECIES_WIGGLYTUFF
+        Species: SPECIES_PHANPY
         Form: 0
         Minimum Level: 59
         Maximum Level: 59
