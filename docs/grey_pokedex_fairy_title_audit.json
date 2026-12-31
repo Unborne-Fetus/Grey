@@ -1,0 +1,415 @@
+{
+  "format": "grey-source-scope-evidence-v1",
+  "nativeForkRuntimeVerified": false,
+  "blobIdentifiers": {
+    "data/type_chart.bin": "5bad4c230b2f8b0eea1e6d9b925575e9be3f94c7",
+    "data/type_palette_map.bin": "bb40f8185b96247022475d6fcaab90440e412491",
+    "data/pml/RegionalDex.bin": "22d464842fa7bf4cdb5a4f00736abd7da1f8fe2b",
+    "tools/grey_title_stage.py": "90c8ace32fc61c22e24c40e4885d471f75c95953",
+    "data/pml/moves/449.yml": "1e373055232976da28ff8766eee095b5e7185d2a",
+    "data/pml/personal/493.yml": "05dc62807301557dcc81e0eedc567c8d2438949a"
+  },
+  "nationalDex": {
+    "approvedMax": 649,
+    "inheritedRuntimeMax": 721,
+    "status": "engine blocked; no ordinary metadata to change national listing",
+    "regionalMetadata": {
+      "wordCount": 722,
+      "uniqueOriginalEntries": 301,
+      "range": [
+        0,
+        300
+      ],
+      "unlistedExtraSpecies": 72,
+      "unlistedSentinel": 999
+    }
+  },
+  "fairy": {
+    "sourceTypeId": 17,
+    "privateSeparateIntegrationTypeId": 18,
+    "personalRecordsCompared": 649,
+    "moveRecordsCompared": 559,
+    "unexpectedTypeDifferences": 0,
+    "approvedSpeciesConversions": [
+      {
+        "id": 35,
+        "name": "SPECIES_CLEFAIRY",
+        "stock": [
+          "NORMAL",
+          "NORMAL"
+        ],
+        "fork": [
+          "FAIRY",
+          "FAIRY"
+        ]
+      },
+      {
+        "id": 36,
+        "name": "SPECIES_CLEFABLE",
+        "stock": [
+          "NORMAL",
+          "NORMAL"
+        ],
+        "fork": [
+          "FAIRY",
+          "FAIRY"
+        ]
+      },
+      {
+        "id": 39,
+        "name": "SPECIES_JIGGLYPUFF",
+        "stock": [
+          "NORMAL",
+          "NORMAL"
+        ],
+        "fork": [
+          "NORMAL",
+          "FAIRY"
+        ]
+      },
+      {
+        "id": 40,
+        "name": "SPECIES_WIGGLYTUFF",
+        "stock": [
+          "NORMAL",
+          "NORMAL"
+        ],
+        "fork": [
+          "NORMAL",
+          "FAIRY"
+        ]
+      },
+      {
+        "id": 122,
+        "name": "SPECIES_MR_MIME",
+        "stock": [
+          "PSYCHIC",
+          "PSYCHIC"
+        ],
+        "fork": [
+          "PSYCHIC",
+          "FAIRY"
+        ]
+      },
+      {
+        "id": 173,
+        "name": "SPECIES_CLEFFA",
+        "stock": [
+          "NORMAL",
+          "NORMAL"
+        ],
+        "fork": [
+          "FAIRY",
+          "FAIRY"
+        ]
+      },
+      {
+        "id": 174,
+        "name": "SPECIES_IGGLYBUFF",
+        "stock": [
+          "NORMAL",
+          "NORMAL"
+        ],
+        "fork": [
+          "NORMAL",
+          "FAIRY"
+        ]
+      },
+      {
+        "id": 175,
+        "name": "SPECIES_TOGEPI",
+        "stock": [
+          "NORMAL",
+          "NORMAL"
+        ],
+        "fork": [
+          "FAIRY",
+          "FAIRY"
+        ]
+      },
+      {
+        "id": 176,
+        "name": "SPECIES_TOGETIC",
+        "stock": [
+          "NORMAL",
+          "FLYING"
+        ],
+        "fork": [
+          "FAIRY",
+          "FLYING"
+        ]
+      },
+      {
+        "id": 183,
+        "name": "SPECIES_MARILL",
+        "stock": [
+          "WATER",
+          "WATER"
+        ],
+        "fork": [
+          "WATER",
+          "FAIRY"
+        ]
+      },
+      {
+        "id": 184,
+        "name": "SPECIES_AZUMARILL",
+        "stock": [
+          "WATER",
+          "WATER"
+        ],
+        "fork": [
+          "WATER",
+          "FAIRY"
+        ]
+      },
+      {
+        "id": 209,
+        "name": "SPECIES_SNUBBULL",
+        "stock": [
+          "NORMAL",
+          "NORMAL"
+        ],
+        "fork": [
+          "FAIRY",
+          "FAIRY"
+        ]
+      },
+      {
+        "id": 210,
+        "name": "SPECIES_GRANBULL",
+        "stock": [
+          "NORMAL",
+          "NORMAL"
+        ],
+        "fork": [
+          "FAIRY",
+          "FAIRY"
+        ]
+      },
+      {
+        "id": 280,
+        "name": "SPECIES_RALTS",
+        "stock": [
+          "PSYCHIC",
+          "PSYCHIC"
+        ],
+        "fork": [
+          "PSYCHIC",
+          "FAIRY"
+        ]
+      },
+      {
+        "id": 281,
+        "name": "SPECIES_KIRLIA",
+        "stock": [
+          "PSYCHIC",
+          "PSYCHIC"
+        ],
+        "fork": [
+          "PSYCHIC",
+          "FAIRY"
+        ]
+      },
+      {
+        "id": 282,
+        "name": "SPECIES_GARDEVOIR",
+        "stock": [
+          "PSYCHIC",
+          "PSYCHIC"
+        ],
+        "fork": [
+          "PSYCHIC",
+          "FAIRY"
+        ]
+      },
+      {
+        "id": 298,
+        "name": "SPECIES_AZURILL",
+        "stock": [
+          "NORMAL",
+          "NORMAL"
+        ],
+        "fork": [
+          "NORMAL",
+          "FAIRY"
+        ]
+      },
+      {
+        "id": 303,
+        "name": "SPECIES_MAWILE",
+        "stock": [
+          "STEEL",
+          "STEEL"
+        ],
+        "fork": [
+          "STEEL",
+          "FAIRY"
+        ]
+      },
+      {
+        "id": 439,
+        "name": "SPECIES_MIME_JR",
+        "stock": [
+          "PSYCHIC",
+          "PSYCHIC"
+        ],
+        "fork": [
+          "PSYCHIC",
+          "FAIRY"
+        ]
+      },
+      {
+        "id": 468,
+        "name": "SPECIES_TOGEKISS",
+        "stock": [
+          "NORMAL",
+          "FLYING"
+        ],
+        "fork": [
+          "FAIRY",
+          "FLYING"
+        ]
+      },
+      {
+        "id": 546,
+        "name": "SPECIES_COTTONEE",
+        "stock": [
+          "GRASS",
+          "GRASS"
+        ],
+        "fork": [
+          "GRASS",
+          "FAIRY"
+        ]
+      },
+      {
+        "id": 547,
+        "name": "SPECIES_WHIMSICOTT",
+        "stock": [
+          "GRASS",
+          "GRASS"
+        ],
+        "fork": [
+          "GRASS",
+          "FAIRY"
+        ]
+      }
+    ],
+    "approvedExistingMoveConversions": [
+      {
+        "id": 186,
+        "name": "MOVE_SWEET_KISS",
+        "type": "FAIRY",
+        "error": false
+      },
+      {
+        "id": 204,
+        "name": "MOVE_CHARM",
+        "type": "FAIRY",
+        "error": false
+      },
+      {
+        "id": 236,
+        "name": "MOVE_MOONLIGHT",
+        "type": "FAIRY",
+        "error": false
+      }
+    ],
+    "chartDimensions": [
+      18,
+      18
+    ],
+    "allowedMultipliers": [
+      0,
+      2,
+      4,
+      8
+    ],
+    "fairyAttackCodes": [
+      4,
+      8,
+      4,
+      2,
+      4,
+      4,
+      4,
+      4,
+      2,
+      2,
+      4,
+      4,
+      4,
+      4,
+      4,
+      8,
+      8,
+      4
+    ],
+    "fairyDefenseCodes": [
+      4,
+      2,
+      4,
+      8,
+      4,
+      4,
+      2,
+      4,
+      8,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      0,
+      2,
+      4
+    ],
+    "fairyPalette": 2,
+    "judgment": {
+      "moveId": 449,
+      "baseType": "Normal",
+      "power": 100,
+      "accuracy": 100,
+      "pp": 10,
+      "plateTypeRuntimeVerified": false
+    },
+    "pixiePlate": {
+      "status": "not verified supported in fork; no ordinary item ID or held effect integration established; do not add placeholder",
+      "ordinaryItemsEnd": 638,
+      "plateEffectsStockRange": [
+        126,
+        141
+      ],
+      "arceusBasePersonalForms": 18
+    }
+  },
+  "title": {
+    "status": "Owner-local stage only; prior exact copy/idempotence/conflict checks passed; no native fork playback. No title archive in ordinary Makefile targets.",
+    "archives": [
+      {
+        "path": "a/0/2/6",
+        "memberCount": 15,
+        "changed": [
+          0,
+          1,
+          2
+        ],
+        "targetSha256": "8e860e1a3743665de68129b2e87384c9773cd02e1be7960b9b9357b36e2bfc09"
+      },
+      {
+        "path": "a/1/5/8",
+        "memberCount": 479,
+        "changed": [
+          454,
+          455,
+          457,
+          459,
+          461
+        ],
+        "targetSha256": "b48f93067f2d89fe4fec6be0f92c1e7d932db1983413e5f9d87776b5dd14d3e9"
+      }
+    ]
+  }
+}
