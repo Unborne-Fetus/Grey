@@ -60,12 +60,12 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 21
         Maximum Level: 21
       Slot 10:
-        Species: SPECIES_SANDSHREW
+        Species: SPECIES_CUBONE
         Form: 0
         Minimum Level: 20
         Maximum Level: 20
       Slot 11:
-        Species: SPECIES_DWEBBLE
+        Species: SPECIES_EKANS
         Form: 0
         Minimum Level: 21
         Maximum Level: 21
