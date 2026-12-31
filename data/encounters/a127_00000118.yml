@@ -60,12 +60,12 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 40
         Maximum Level: 40
       Slot 10:
-        Species: SPECIES_DUOSION
+        Species: SPECIES_GOTHORITA
         Form: 0
         Minimum Level: 39
         Maximum Level: 39
       Slot 11:
-        Species: SPECIES_GARBODOR
+        Species: SPECIES_STUNKY
         Form: 0
         Minimum Level: 40
         Maximum Level: 40
@@ -121,7 +121,7 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 44
         Maximum Level: 44
       Slot 10:
-        Species: SPECIES_DUOSION
+        Species: SPECIES_GOTHORITA
         Form: 0
         Minimum Level: 43
         Maximum Level: 43
@@ -187,7 +187,7 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 40
         Maximum Level: 40
       Slot 11:
-        Species: SPECIES_REUNICLUS
+        Species: SPECIES_GOTHITELLE
         Form: 0
         Minimum Level: 40
         Maximum Level: 40
