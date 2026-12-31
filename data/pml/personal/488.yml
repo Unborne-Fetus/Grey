@@ -1,10 +1,10 @@
 SPECIES_CRESSELIA:
 - Base HP: 120
 - Base Attack: 70
-- Base Defense: 120
+- Base Defense: 110
 - Base Speed: 85
 - Base Special Attack: 75
-- Base Special Defense: 130
+- Base Special Defense: 120
 - Primary Type: TYPE_PSYCHIC
 - Secondary Type: TYPE_PSYCHIC
 - Capture Rate: 3
