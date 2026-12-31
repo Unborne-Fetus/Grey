@@ -167,10 +167,10 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 24
         Maximum Level: 24
       Slot 7:
-        Species: SPECIES_AUDINO
+        Species: SPECIES_GOTHITA
         Form: 0
-        Minimum Level: 24
-        Maximum Level: 24
+        Minimum Level: 22
+        Maximum Level: 22
       Slot 8:
         Species: SPECIES_CINCCINO
         Form: 0
