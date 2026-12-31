@@ -214,8 +214,8 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 30
         Maximum Level: 40
       Slot 4:
-        Species: SPECIES_BASCULIN
-        Form: 1
+        Species: SPECIES_WOOPER
+        Form: 0
         Minimum Level: 30
         Maximum Level: 40
     SPECIAL:
