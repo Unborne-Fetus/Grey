@@ -121,12 +121,12 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 67
         Maximum Level: 67
       Slot 10:
-        Species: SPECIES_RATICATE
+        Species: SPECIES_DROWZEE
         Form: 0
         Minimum Level: 67
         Maximum Level: 67
       Slot 11:
-        Species: SPECIES_GOLBAT
+        Species: SPECIES_MEOWTH
         Form: 0
         Minimum Level: 67
         Maximum Level: 67
