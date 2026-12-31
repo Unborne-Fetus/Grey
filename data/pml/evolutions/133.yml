@@ -28,6 +28,6 @@ SPECIES_EEVEE:
     - Parameter: 0
     - Target Species: SPECIES_UMBREON 
   - EVOLUTION_7:
-    - Method: METHOD_ITEM_USE 
-    - Parameter: 109
-    - Target Species: SPECIES_SYLVEON
+    - Method: METHOD_NONE
+    - Parameter: 0
+    - Target Species: SPECIES_NONE
