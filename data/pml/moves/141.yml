@@ -2,9 +2,9 @@ MOVE_LEECH_LIFE:
 - Type: TYPE_BUG
 - Quality: EFFECT_LIFE_STEAL
 - Category: SPLIT_PHYSICAL
-- Power: 20
+- Power: 80
 - Accuracy: 100
-- Base PP: 15
+- Base PP: 10
 - Priority: 0
 - Hit: 0 | 0
 - Inflict Status: STATUS_NONE
