@@ -1,9 +1,9 @@
 SPECIES_MAGCARGO:
-- Base HP: 50
+- Base HP: 60
 - Base Attack: 50
 - Base Defense: 120
 - Base Speed: 30
-- Base Special Attack: 80
+- Base Special Attack: 90
 - Base Special Defense: 80
 - Primary Type: TYPE_FIRE
 - Secondary Type: TYPE_ROCK
