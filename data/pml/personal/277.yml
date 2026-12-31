@@ -3,7 +3,7 @@ SPECIES_SWELLOW:
 - Base Attack: 85
 - Base Defense: 60
 - Base Speed: 125
-- Base Special Attack: 50
+- Base Special Attack: 75
 - Base Special Defense: 50
 - Primary Type: TYPE_NORMAL
 - Secondary Type: TYPE_FLYING
