@@ -60,12 +60,12 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 57
         Maximum Level: 57
       Slot 10:
-        Species: SPECIES_PALPITOAD
+        Species: SPECIES_SUDOWOODO
         Form: 0
         Minimum Level: 57
         Maximum Level: 57
       Slot 11:
-        Species: SPECIES_THROH
+        Species: SPECIES_PIDGEY
         Form: 0
         Minimum Level: 57
         Maximum Level: 57
@@ -126,7 +126,7 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 65
         Maximum Level: 65
       Slot 11:
-        Species: SPECIES_THROH
+        Species: SPECIES_LEDYBA
         Form: 0
         Minimum Level: 65
         Maximum Level: 65
@@ -187,7 +187,7 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 57
         Maximum Level: 57
       Slot 11:
-        Species: SPECIES_SAWK
+        Species: SPECIES_ILLUMISE
         Form: 0
         Minimum Level: 57
         Maximum Level: 57
