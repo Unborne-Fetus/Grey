@@ -35,10 +35,10 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 23
         Maximum Level: 23
       Slot 5:
-        Species: SPECIES_VENIPEDE
+        Species: SPECIES_HERACROSS
         Form: 0
-        Minimum Level: 21
-        Maximum Level: 21
+        Minimum Level: 22
+        Maximum Level: 22
       Slot 6:
         Species: SPECIES_ROSELIA
         Form: 0
@@ -65,7 +65,7 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 24
         Maximum Level: 24
       Slot 11:
-        Species: SPECIES_SWADLOON
+        Species: SPECIES_COTTONEE
         Form: 0
         Minimum Level: 24
         Maximum Level: 24
@@ -126,7 +126,7 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 26
         Maximum Level: 26
       Slot 11:
-        Species: SPECIES_SWADLOON
+        Species: SPECIES_COTTONEE
         Form: 0
         Minimum Level: 26
         Maximum Level: 26
@@ -182,12 +182,12 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 24
         Maximum Level: 24
       Slot 10:
-        Species: SPECIES_LEAVANNY
+        Species: SPECIES_VOLBEAT
         Form: 0
         Minimum Level: 24
         Maximum Level: 24
       Slot 11:
-        Species: SPECIES_LILLIGANT
+        Species: SPECIES_SCYTHER
         Form: 0
         Minimum Level: 24
         Maximum Level: 24
