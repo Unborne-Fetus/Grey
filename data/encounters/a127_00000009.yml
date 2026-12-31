@@ -60,12 +60,12 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 56
         Maximum Level: 56
       Slot 10:
-        Species: SPECIES_PETILIL
+        Species: SPECIES_PIKACHU
         Form: 0
         Minimum Level: 57
         Maximum Level: 57
       Slot 11:
-        Species: SPECIES_SWADLOON
+        Species: SPECIES_ARIADOS
         Form: 0
         Minimum Level: 56
         Maximum Level: 56
@@ -126,7 +126,7 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 65
         Maximum Level: 65
       Slot 11:
-        Species: SPECIES_SWADLOON
+        Species: SPECIES_NATU
         Form: 0
         Minimum Level: 64
         Maximum Level: 64
@@ -182,12 +182,12 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 57
         Maximum Level: 57
       Slot 10:
-        Species: SPECIES_SLAKING
+        Species: SPECIES_BEEDRILL
         Form: 0
         Minimum Level: 57
         Maximum Level: 57
       Slot 11:
-        Species: SPECIES_LILLIGANT
+        Species: SPECIES_BURMY
         Form: 0
         Minimum Level: 57
         Maximum Level: 57
