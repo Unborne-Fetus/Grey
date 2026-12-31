@@ -60,12 +60,12 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 34
         Maximum Level: 34
       Slot 10:
-        Species: SPECIES_BANETTE
+        Species: SPECIES_GOTHITA
         Form: 0
-        Minimum Level: 34
-        Maximum Level: 34
+        Minimum Level: 31
+        Maximum Level: 31
       Slot 11:
-        Species: SPECIES_DUOSION
+        Species: SPECIES_GOTHORITA
         Form: 0
         Minimum Level: 34
         Maximum Level: 34
