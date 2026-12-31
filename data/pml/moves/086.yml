@@ -3,7 +3,7 @@ MOVE_THUNDER_WAVE:
 - Quality: EFFECT_STATUS_INFLICTING
 - Category: SPLIT_STATUS
 - Power: 0
-- Accuracy: 100
+- Accuracy: 90
 - Base PP: 20
 - Priority: 0
 - Hit: 0 | 0
