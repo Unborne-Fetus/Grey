@@ -1,549 +1,1115 @@
 {
-  "format": "grey-existing-move-deferred-v1",
-  "status": "Planning data only; not installed. Apply only after a compatible ordinary source build has verified expanded learnset capacity and existing moves.",
+  "format": "grey-existing-move-deferred-v2",
+  "status": "Disposition complete, no direct extra rows installed because every target has exactly 25 existing rows plus stock sentinel. No stock rows removed.",
   "limits": {
     "speciesMax": 649,
     "moveMax": 559,
     "stockEntryLimit": 25,
     "levelMax": 100
   },
+  "sourceVerification": {
+    "exactBranchLearnsetFilesRead": 82,
+    "targetSpecies": 45,
+    "allTargetsAtCapacity": true
+  },
+  "summary": {
+    "total": 77,
+    "ancestorLevelUp": 42,
+    "ownerEggStageAlternative": 3,
+    "omittedCapacity": 32,
+    "legitimatelyAddable": 0
+  },
   "rows": [
     {
       "speciesId": 6,
       "moveId": 34,
+      "moveName": "MOVE_BODY_SLAM",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 5,
+          "level": 50
+        },
+        {
+          "speciesId": 4,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 6,
       "moveId": 38,
+      "moveName": "MOVE_DOUBLEEDGE",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 5,
+          "level": 50
+        },
+        {
+          "speciesId": 4,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 25,
       "moveId": 351,
+      "moveName": "MOVE_SHOCK_WAVE",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 172,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 35,
       "moveId": 68,
+      "moveName": "MOVE_COUNTER",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 173,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 57,
       "moveId": 264,
+      "moveName": "MOVE_FOCUS_PUNCH",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "owner_r16_egg_alternative_pending_ordinary_local_stage",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": true,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 67,
       "moveId": 118,
+      "moveName": "MOVE_METRONOME",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 66,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 67,
       "moveId": 264,
+      "moveName": "MOVE_FOCUS_PUNCH",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 66,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 67,
       "moveId": 290,
+      "moveName": "MOVE_SECRET_POWER",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 66,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 68,
       "moveId": 102,
+      "moveName": "MOVE_MIMIC",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 67,
+          "level": 50
+        },
+        {
+          "speciesId": 66,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 68,
       "moveId": 118,
+      "moveName": "MOVE_METRONOME",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 66,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 68,
       "moveId": 264,
+      "moveName": "MOVE_FOCUS_PUNCH",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 66,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 76,
       "moveId": 439,
+      "moveName": "MOVE_ROCK_WRECKER",
       "level": 53,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 80,
       "moveId": 102,
+      "moveName": "MOVE_MIMIC",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 79,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 82,
       "moveId": 102,
+      "moveName": "MOVE_MIMIC",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 81,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 97,
       "moveId": 34,
+      "moveName": "MOVE_BODY_SLAM",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 96,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 97,
       "moveId": 38,
+      "moveName": "MOVE_DOUBLEEDGE",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 96,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 106,
       "moveId": 102,
+      "moveName": "MOVE_MIMIC",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 236,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 106,
       "moveId": 118,
+      "moveName": "MOVE_METRONOME",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 106,
       "moveId": 264,
+      "moveName": "MOVE_FOCUS_PUNCH",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 107,
       "moveId": 102,
+      "moveName": "MOVE_MIMIC",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 236,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 107,
       "moveId": 118,
+      "moveName": "MOVE_METRONOME",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 107,
       "moveId": 290,
+      "moveName": "MOVE_SECRET_POWER",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 236,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 112,
       "moveId": 102,
+      "moveName": "MOVE_MIMIC",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 111,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 112,
       "moveId": 439,
+      "moveName": "MOVE_ROCK_WRECKER",
       "level": 53,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 113,
       "moveId": 351,
+      "moveName": "MOVE_SHOCK_WAVE",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 124,
       "moveId": 118,
+      "moveName": "MOVE_METRONOME",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 238,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 141,
       "moveId": 352,
+      "moveName": "MOVE_WATER_PULSE",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 140,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 149,
       "moveId": 434,
+      "moveName": "MOVE_DRACO_METEOR",
       "level": 57,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 157,
       "moveId": 102,
+      "moveName": "MOVE_MIMIC",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 156,
+          "level": 50
+        },
+        {
+          "speciesId": 155,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 157,
       "moveId": 264,
+      "moveName": "MOVE_FOCUS_PUNCH",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 156,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 181,
       "moveId": 38,
+      "moveName": "MOVE_DOUBLEEDGE",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 180,
+          "level": 50
+        },
+        {
+          "speciesId": 179,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 181,
       "moveId": 68,
+      "moveName": "MOVE_COUNTER",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 180,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 181,
       "moveId": 69,
+      "moveName": "MOVE_SEISMIC_TOSS",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 180,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 199,
       "moveId": 102,
+      "moveName": "MOVE_MIMIC",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 79,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 205,
       "moveId": 68,
+      "moveName": "MOVE_COUNTER",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "owner_r16_egg_alternative_pending_ordinary_local_stage",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": true,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 229,
       "moveId": 102,
+      "moveName": "MOVE_MIMIC",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 228,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 229,
       "moveId": 290,
+      "moveName": "MOVE_SECRET_POWER",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 228,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 242,
       "moveId": 264,
+      "moveName": "MOVE_FOCUS_PUNCH",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 113,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 289,
       "moveId": 264,
+      "moveName": "MOVE_FOCUS_PUNCH",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 288,
+          "level": 37
+        },
+        {
+          "speciesId": 287,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 289,
       "moveId": 290,
+      "moveName": "MOVE_SECRET_POWER",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 288,
+          "level": 50
+        },
+        {
+          "speciesId": 287,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 289,
       "moveId": 351,
+      "moveName": "MOVE_SHOCK_WAVE",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 288,
+          "level": 50
+        },
+        {
+          "speciesId": 287,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 295,
       "moveId": 38,
+      "moveName": "MOVE_DOUBLEEDGE",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 294,
+          "level": 50
+        },
+        {
+          "speciesId": 293,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 302,
       "moveId": 69,
+      "moveName": "MOVE_SEISMIC_TOSS",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 303,
       "moveId": 264,
+      "moveName": "MOVE_FOCUS_PUNCH",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 303,
       "moveId": 290,
+      "moveName": "MOVE_SECRET_POWER",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 305,
       "moveId": 264,
+      "moveName": "MOVE_FOCUS_PUNCH",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 306,
       "moveId": 69,
+      "moveName": "MOVE_SEISMIC_TOSS",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 306,
       "moveId": 439,
+      "moveName": "MOVE_ROCK_WRECKER",
       "level": 53,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 308,
       "moveId": 25,
+      "moveName": "MOVE_MEGA_KICK",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 307,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 308,
       "moveId": 34,
+      "moveName": "MOVE_BODY_SLAM",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 307,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 308,
       "moveId": 38,
+      "moveName": "MOVE_DOUBLEEDGE",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 307,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 311,
       "moveId": 102,
+      "moveName": "MOVE_MIMIC",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 312,
       "moveId": 102,
+      "moveName": "MOVE_MIMIC",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 317,
       "moveId": 290,
+      "moveName": "MOVE_SECRET_POWER",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 316,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 317,
       "moveId": 331,
+      "moveName": "MOVE_BULLET_SEED",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 316,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 326,
       "moveId": 102,
+      "moveName": "MOVE_MIMIC",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 325,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 332,
       "moveId": 38,
+      "moveName": "MOVE_DOUBLEEDGE",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 331,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 332,
       "moveId": 68,
+      "moveName": "MOVE_COUNTER",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "owner_r16_egg_alternative_pending_ordinary_local_stage",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": true,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 334,
       "moveId": 290,
+      "moveName": "MOVE_SECRET_POWER",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 333,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 335,
       "moveId": 352,
+      "moveName": "MOVE_WATER_PULSE",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 352,
       "moveId": 102,
+      "moveName": "MOVE_MIMIC",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 356,
       "moveId": 5,
+      "moveName": "MOVE_MEGA_PUNCH",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 356,
       "moveId": 25,
+      "moveName": "MOVE_MEGA_KICK",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 356,
       "moveId": 34,
+      "moveName": "MOVE_BODY_SLAM",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "existing_pre_evolution_level_up",
+      "ancestorAlternatives": [
+        {
+          "speciesId": 355,
+          "level": 50
+        }
+      ],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 373,
       "moveId": 434,
+      "moveName": "MOVE_DRACO_METEOR",
       "level": 57,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 377,
       "moveId": 290,
+      "moveName": "MOVE_SECRET_POWER",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 377,
       "moveId": 351,
+      "moveName": "MOVE_SHOCK_WAVE",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 378,
       "moveId": 290,
+      "moveName": "MOVE_SECRET_POWER",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 378,
       "moveId": 351,
+      "moveName": "MOVE_SHOCK_WAVE",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 379,
       "moveId": 69,
+      "moveName": "MOVE_SEISMIC_TOSS",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 379,
       "moveId": 102,
+      "moveName": "MOVE_MIMIC",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 379,
       "moveId": 264,
+      "moveName": "MOVE_FOCUS_PUNCH",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 379,
       "moveId": 290,
+      "moveName": "MOVE_SECRET_POWER",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 380,
       "moveId": 351,
+      "moveName": "MOVE_SHOCK_WAVE",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 380,
       "moveId": 460,
+      "moveName": "MOVE_SPACIAL_REND",
       "level": 60,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 381,
       "moveId": 351,
+      "moveName": "MOVE_SHOCK_WAVE",
       "level": 50,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     },
     {
       "speciesId": 381,
       "moveId": 460,
+      "moveName": "MOVE_SPACIAL_REND",
       "level": 60,
+      "targetCurrentRows": 25,
+      "disposition": "omit_direct_row_at_capacity",
+      "ancestorAlternatives": [],
       "ownerEggAlternative": false,
       "ownerTMAlternative": false
     }
