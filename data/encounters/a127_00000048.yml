@@ -55,17 +55,17 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 34
         Maximum Level: 34
       Slot 9:
-        Species: SPECIES_CAMERUPT
+        Species: SPECIES_SPOINK
         Form: 0
-        Minimum Level: 33
-        Maximum Level: 33
+        Minimum Level: 31
+        Maximum Level: 31
       Slot 10:
         Species: SPECIES_TRAPINCH
         Form: 0
         Minimum Level: 34
         Maximum Level: 34
       Slot 11:
-        Species: SPECIES_CAMERUPT
+        Species: SPECIES_PONYTA
         Form: 0
         Minimum Level: 33
         Maximum Level: 33
@@ -116,7 +116,7 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 38
         Maximum Level: 38
       Slot 9:
-        Species: SPECIES_CAMERUPT
+        Species: SPECIES_GRUMPIG
         Form: 0
         Minimum Level: 37
         Maximum Level: 37
