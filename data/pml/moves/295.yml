@@ -2,7 +2,7 @@ MOVE_LUSTER_PURGE:
 - Type: TYPE_PSYCHIC
 - Quality: EFFECT_DAMAGE_AND_TARGET_STAT_EFFECT
 - Category: SPLIT_SPECIAL
-- Power: 70
+- Power: 95
 - Accuracy: 100
 - Base PP: 5
 - Priority: 0
