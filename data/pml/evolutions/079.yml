@@ -8,9 +8,9 @@ SPECIES_SLOWPOKE:
   - Parameter: 221
   - Target Species: SPECIES_SLOWKING
 - EVOLUTION_2:
-  - Method: METHOD_NONE
-  - Parameter: 0
-  - Target Species: SPECIES_NONE
+  - Method: METHOD_ITEM_USE
+  - Parameter: 221
+  - Target Species: SPECIES_SLOWKING
 - EVOLUTION_3:
   - Method: METHOD_NONE
   - Parameter: 0

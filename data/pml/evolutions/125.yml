@@ -4,9 +4,9 @@ SPECIES_ELECTABUZZ:
     - Parameter: ITEM_ELECTIRIZER 
     - Target Species: SPECIES_ELECTIVIRE 
   - EVOLUTION_1:
-    - Method: METHOD_NONE 
-    - Parameter: 0 
-    - Target Species: SPECIES_NONE 
+    - Method: METHOD_ITEM_USE 
+    - Parameter: 322 
+    - Target Species: SPECIES_ELECTIVIRE 
   - EVOLUTION_2:
     - Method: METHOD_NONE 
     - Parameter: 0 

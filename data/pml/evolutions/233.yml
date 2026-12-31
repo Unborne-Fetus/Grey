@@ -4,9 +4,9 @@ SPECIES_PORYGON2:
     - Parameter: ITEM_DUBIOUS_DISC 
     - Target Species: SPECIES_PORYGONZ 
   - EVOLUTION_1:
-    - Method: METHOD_NONE 
-    - Parameter: 0 
-    - Target Species: SPECIES_NONE 
+    - Method: METHOD_ITEM_USE 
+    - Parameter: 324 
+    - Target Species: SPECIES_PORYGONZ 
   - EVOLUTION_2:
     - Method: METHOD_NONE 
     - Parameter: 0 

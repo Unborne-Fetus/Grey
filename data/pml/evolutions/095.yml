@@ -4,9 +4,9 @@ SPECIES_ONIX:
   - Parameter: 233
   - Target Species: SPECIES_STEELIX
 - EVOLUTION_1:
-  - Method: METHOD_NONE
-  - Parameter: 0
-  - Target Species: SPECIES_NONE
+  - Method: METHOD_ITEM_USE
+  - Parameter: 233
+  - Target Species: SPECIES_STEELIX
 - EVOLUTION_2:
   - Method: METHOD_NONE
   - Parameter: 0

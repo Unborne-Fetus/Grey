@@ -4,9 +4,9 @@ SPECIES_MAGMAR:
     - Parameter: ITEM_MAGMARIZER 
     - Target Species: SPECIES_MAGMORTAR 
   - EVOLUTION_1:
-    - Method: METHOD_NONE 
-    - Parameter: 0 
-    - Target Species: SPECIES_NONE 
+    - Method: METHOD_ITEM_USE 
+    - Parameter: 323 
+    - Target Species: SPECIES_MAGMORTAR 
   - EVOLUTION_2:
     - Method: METHOD_NONE 
     - Parameter: 0 

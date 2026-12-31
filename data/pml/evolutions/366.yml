@@ -8,13 +8,13 @@ SPECIES_CLAMPERL:
     - Parameter: ITEM_DEEPSEASCALE 
     - Target Species: SPECIES_GOREBYSS 
   - EVOLUTION_2:
-    - Method: METHOD_NONE 
-    - Parameter: 0 
-    - Target Species: SPECIES_NONE 
+    - Method: METHOD_ITEM_USE 
+    - Parameter: 226 
+    - Target Species: SPECIES_HUNTAIL 
   - EVOLUTION_3:
-    - Method: METHOD_NONE 
-    - Parameter: 0 
-    - Target Species: SPECIES_NONE 
+    - Method: METHOD_ITEM_USE 
+    - Parameter: 227 
+    - Target Species: SPECIES_GOREBYSS 
   - EVOLUTION_4:
     - Method: METHOD_NONE 
     - Parameter: 0 
