@@ -60,12 +60,12 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 57
         Maximum Level: 57
       Slot 10:
-        Species: SPECIES_ZEBSTRIKA
+        Species: SPECIES_KRICKETOT
         Form: 0
         Minimum Level: 58
         Maximum Level: 58
       Slot 11:
-        Species: SPECIES_TRANQUILL
+        Species: SPECIES_BELLSPROUT
         Form: 0
         Minimum Level: 57
         Maximum Level: 57
@@ -121,12 +121,12 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 65
         Maximum Level: 65
       Slot 10:
-        Species: SPECIES_ZEBSTRIKA
+        Species: SPECIES_POOCHYENA
         Form: 0
         Minimum Level: 66
         Maximum Level: 66
       Slot 11:
-        Species: SPECIES_TRANQUILL
+        Species: SPECIES_WURMPLE
         Form: 0
         Minimum Level: 65
         Maximum Level: 65
@@ -187,7 +187,7 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 58
         Maximum Level: 58
       Slot 11:
-        Species: SPECIES_STOUTLAND
+        Species: SPECIES_STANTLER
         Form: 0
         Minimum Level: 58
         Maximum Level: 58
