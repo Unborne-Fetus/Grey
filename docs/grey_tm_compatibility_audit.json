@@ -1,0 +1,170 @@
+{
+  "format": "grey-existing-tm-compatibility-audit-v1",
+  "status": "Source-only migration; native fork runtime not verified",
+  "method": "Compare 649 exact stock compatibility rows with all 128 corresponding fork bit columns. Read owner-approved native target and preserve all unrelated fork bits. Ordinary archive build has no separate TM move-table override.",
+  "verifiedSourceSpecies": 649,
+  "vectorMatches": [
+    {
+      "i": 39,
+      "first": [
+        39,
+        1
+      ],
+      "second": [
+        0,
+        148
+      ],
+      "same": [
+        39,
+        1
+      ]
+    },
+    {
+      "i": 69,
+      "first": [
+        69,
+        0
+      ],
+      "second": [
+        15,
+        144
+      ],
+      "same": [
+        69,
+        0
+      ]
+    },
+    {
+      "i": 72,
+      "first": [
+        72,
+        1
+      ],
+      "second": [
+        56,
+        76
+      ],
+      "same": [
+        72,
+        1
+      ]
+    },
+    {
+      "i": 74,
+      "first": [
+        74,
+        0
+      ],
+      "second": [
+        53,
+        107
+      ],
+      "same": [
+        74,
+        0
+      ]
+    },
+    {
+      "i": 84,
+      "first": [
+        84,
+        0
+      ],
+      "second": [
+        91,
+        73
+      ],
+      "same": [
+        84,
+        0
+      ]
+    }
+  ],
+  "thunderWaveMismatch": {
+    "speciesId": 602,
+    "species": "Tynamo",
+    "stock": 0,
+    "fork": 1,
+    "preserved": true
+  },
+  "changes": [
+    {
+      "id": 140,
+      "bit": 39,
+      "from": 0,
+      "to": 1,
+      "name": "SPECIES_KABUTO",
+      "path": "data/pml/personal/140.yml",
+      "word": 2,
+      "bitWithinWord": 7,
+      "already": true,
+      "priorWord": "0040bad0",
+      "nextWord": "0040bad0"
+    },
+    {
+      "id": 163,
+      "bit": 69,
+      "from": 0,
+      "to": 1,
+      "name": "SPECIES_HOOTHOOT",
+      "path": "data/pml/personal/163.yml",
+      "word": 3,
+      "bitWithinWord": 5,
+      "already": false,
+      "priorWord": "22d01000",
+      "nextWord": "22d01020"
+    },
+    {
+      "id": 164,
+      "bit": 69,
+      "from": 0,
+      "to": 1,
+      "name": "SPECIES_NOCTOWL",
+      "path": "data/pml/personal/164.yml",
+      "word": 3,
+      "bitWithinWord": 5,
+      "already": false,
+      "priorWord": "22d01008",
+      "nextWord": "22d01028"
+    },
+    {
+      "id": 207,
+      "bit": 84,
+      "from": 0,
+      "to": 1,
+      "name": "SPECIES_GLIGAR",
+      "path": "data/pml/personal/207.yml",
+      "word": 3,
+      "bitWithinWord": 20,
+      "already": false,
+      "priorWord": "23c9ac52",
+      "nextWord": "23d9ac52"
+    },
+    {
+      "id": 211,
+      "bit": 74,
+      "from": 0,
+      "to": 1,
+      "name": "SPECIES_QWILFISH",
+      "path": "data/pml/personal/211.yml",
+      "word": 3,
+      "bitWithinWord": 10,
+      "already": false,
+      "priorWord": "22c80302",
+      "nextWord": "22c80702"
+    },
+    {
+      "id": 335,
+      "bit": 72,
+      "from": 0,
+      "to": 1,
+      "name": "SPECIES_ZANGOOSE",
+      "path": "data/pml/personal/335.yml",
+      "word": 3,
+      "bitWithinWord": 8,
+      "already": false,
+      "priorWord": "22c98407",
+      "nextWord": "22c98507"
+    }
+  ]
+}
