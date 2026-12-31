@@ -3,7 +3,7 @@ MOVE_SWAGGER:
 - Quality: EFFECT_RAISING_TARGET_STAT
 - Category: SPLIT_STATUS
 - Power: 0
-- Accuracy: 90
+- Accuracy: 85
 - Base PP: 15
 - Priority: 0
 - Hit: 0 | 0
