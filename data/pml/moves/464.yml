@@ -3,7 +3,7 @@ MOVE_DARK_VOID:
 - Quality: EFFECT_STATUS_INFLICTING
 - Category: SPLIT_STATUS
 - Power: 0
-- Accuracy: 80
+- Accuracy: 50
 - Base PP: 10
 - Priority: 0
 - Hit: 0 | 0
