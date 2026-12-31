@@ -60,10 +60,10 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 18
         Maximum Level: 18
       Slot 10:
-        Species: SPECIES_PETILIL
+        Species: SPECIES_BUNEARY
         Form: 0
-        Minimum Level: 17
-        Maximum Level: 17
+        Minimum Level: 16
+        Maximum Level: 16
       Slot 11:
         Species: SPECIES_EEVEE
         Form: 0
@@ -121,10 +121,10 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 19
         Maximum Level: 19
       Slot 10:
-        Species: SPECIES_PETILIL
+        Species: SPECIES_BUNEARY
         Form: 0
-        Minimum Level: 18
-        Maximum Level: 18
+        Minimum Level: 17
+        Maximum Level: 17
       Slot 11:
         Species: SPECIES_EEVEE
         Form: 0
