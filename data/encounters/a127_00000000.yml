@@ -214,8 +214,8 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 50
         Maximum Level: 60
       Slot 4:
-        Species: SPECIES_BASCULIN
-        Form: 1
+        Species: SPECIES_SURSKIT
+        Form: 0
         Minimum Level: 50
         Maximum Level: 60
     SPECIAL:
