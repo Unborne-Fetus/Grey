@@ -1,10 +1,10 @@
 SPECIES_CHIMECHO:
-- Base HP: 65
+- Base HP: 75
 - Base Attack: 50
-- Base Defense: 70
+- Base Defense: 80
 - Base Speed: 65
 - Base Special Attack: 95
-- Base Special Defense: 80
+- Base Special Defense: 90
 - Primary Type: TYPE_PSYCHIC
 - Secondary Type: TYPE_PSYCHIC
 - Capture Rate: 45
