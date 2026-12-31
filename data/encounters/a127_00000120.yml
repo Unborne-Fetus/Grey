@@ -60,12 +60,12 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 38
         Maximum Level: 38
       Slot 10:
-        Species: SPECIES_ROSELIA
+        Species: SPECIES_HERACROSS
         Form: 0
-        Minimum Level: 37
-        Maximum Level: 37
+        Minimum Level: 36
+        Maximum Level: 36
       Slot 11:
-        Species: SPECIES_TRANQUILL
+        Species: SPECIES_ODDISH
         Form: 0
         Minimum Level: 38
         Maximum Level: 38
@@ -121,12 +121,12 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 42
         Maximum Level: 42
       Slot 10:
-        Species: SPECIES_ROSELIA
+        Species: SPECIES_MR_MIME
         Form: 0
         Minimum Level: 41
         Maximum Level: 41
       Slot 11:
-        Species: SPECIES_TRANQUILL
+        Species: SPECIES_HOPPIP
         Form: 0
         Minimum Level: 42
         Maximum Level: 42
@@ -187,7 +187,7 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 38
         Maximum Level: 38
       Slot 11:
-        Species: SPECIES_ROSERADE
+        Species: SPECIES_CHERUBI
         Form: 0
         Minimum Level: 38
         Maximum Level: 38
