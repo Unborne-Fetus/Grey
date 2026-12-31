@@ -1,0 +1,551 @@
+{
+  "format": "grey-existing-move-deferred-v1",
+  "status": "Planning data only; not installed. Apply only after a compatible ordinary source build has verified expanded learnset capacity and existing moves.",
+  "limits": {
+    "speciesMax": 649,
+    "moveMax": 559,
+    "stockEntryLimit": 25,
+    "levelMax": 100
+  },
+  "rows": [
+    {
+      "speciesId": 6,
+      "moveId": 34,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 6,
+      "moveId": 38,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 25,
+      "moveId": 351,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 35,
+      "moveId": 68,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 57,
+      "moveId": 264,
+      "level": 50,
+      "ownerEggAlternative": true,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 67,
+      "moveId": 118,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 67,
+      "moveId": 264,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 67,
+      "moveId": 290,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 68,
+      "moveId": 102,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 68,
+      "moveId": 118,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 68,
+      "moveId": 264,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 76,
+      "moveId": 439,
+      "level": 53,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 80,
+      "moveId": 102,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 82,
+      "moveId": 102,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 97,
+      "moveId": 34,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 97,
+      "moveId": 38,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 106,
+      "moveId": 102,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 106,
+      "moveId": 118,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 106,
+      "moveId": 264,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 107,
+      "moveId": 102,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 107,
+      "moveId": 118,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 107,
+      "moveId": 290,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 112,
+      "moveId": 102,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 112,
+      "moveId": 439,
+      "level": 53,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 113,
+      "moveId": 351,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 124,
+      "moveId": 118,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 141,
+      "moveId": 352,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 149,
+      "moveId": 434,
+      "level": 57,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 157,
+      "moveId": 102,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 157,
+      "moveId": 264,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 181,
+      "moveId": 38,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 181,
+      "moveId": 68,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 181,
+      "moveId": 69,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 199,
+      "moveId": 102,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 205,
+      "moveId": 68,
+      "level": 50,
+      "ownerEggAlternative": true,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 229,
+      "moveId": 102,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 229,
+      "moveId": 290,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 242,
+      "moveId": 264,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 289,
+      "moveId": 264,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 289,
+      "moveId": 290,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 289,
+      "moveId": 351,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 295,
+      "moveId": 38,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 302,
+      "moveId": 69,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 303,
+      "moveId": 264,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 303,
+      "moveId": 290,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 305,
+      "moveId": 264,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 306,
+      "moveId": 69,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 306,
+      "moveId": 439,
+      "level": 53,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 308,
+      "moveId": 25,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 308,
+      "moveId": 34,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 308,
+      "moveId": 38,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 311,
+      "moveId": 102,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 312,
+      "moveId": 102,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 317,
+      "moveId": 290,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 317,
+      "moveId": 331,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 326,
+      "moveId": 102,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 332,
+      "moveId": 38,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 332,
+      "moveId": 68,
+      "level": 50,
+      "ownerEggAlternative": true,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 334,
+      "moveId": 290,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 335,
+      "moveId": 352,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 352,
+      "moveId": 102,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 356,
+      "moveId": 5,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 356,
+      "moveId": 25,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 356,
+      "moveId": 34,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 373,
+      "moveId": 434,
+      "level": 57,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 377,
+      "moveId": 290,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 377,
+      "moveId": 351,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 378,
+      "moveId": 290,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 378,
+      "moveId": 351,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 379,
+      "moveId": 69,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 379,
+      "moveId": 102,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 379,
+      "moveId": 264,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 379,
+      "moveId": 290,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 380,
+      "moveId": 351,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 380,
+      "moveId": 460,
+      "level": 60,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 381,
+      "moveId": 351,
+      "level": 50,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    },
+    {
+      "speciesId": 381,
+      "moveId": 460,
+      "level": 60,
+      "ownerEggAlternative": false,
+      "ownerTMAlternative": false
+    }
+  ]
+}
