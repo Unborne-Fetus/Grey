@@ -214,7 +214,7 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 30
         Maximum Level: 40
       Slot 4:
-        Species: SPECIES_FRILLISH
+        Species: SPECIES_TENTACOOL
         Form: 0
         Minimum Level: 30
         Maximum Level: 40
@@ -513,7 +513,7 @@ ENCOUNTER_CONTAINER_1:
         Minimum Level: 30
         Maximum Level: 40
       Slot 4:
-        Species: SPECIES_FRILLISH
+        Species: SPECIES_TENTACOOL
         Form: 0
         Minimum Level: 30
         Maximum Level: 40
@@ -812,7 +812,7 @@ ENCOUNTER_CONTAINER_2:
         Minimum Level: 30
         Maximum Level: 40
       Slot 4:
-        Species: SPECIES_FRILLISH
+        Species: SPECIES_TENTACOOL
         Form: 0
         Minimum Level: 30
         Maximum Level: 40
@@ -1111,7 +1111,7 @@ ENCOUNTER_CONTAINER_3:
         Minimum Level: 30
         Maximum Level: 40
       Slot 4:
-        Species: SPECIES_FRILLISH
+        Species: SPECIES_TENTACOOL
         Form: 0
         Minimum Level: 30
         Maximum Level: 40
