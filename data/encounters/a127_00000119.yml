@@ -60,12 +60,12 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 39
         Maximum Level: 39
       Slot 10:
-        Species: SPECIES_GLIGAR
+        Species: SPECIES_SHINX
         Form: 0
         Minimum Level: 39
         Maximum Level: 39
       Slot 11:
-        Species: SPECIES_KARRABLAST
+        Species: SPECIES_PARAS
         Form: 0
         Minimum Level: 39
         Maximum Level: 39
@@ -121,12 +121,12 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 43
         Maximum Level: 43
       Slot 10:
-        Species: SPECIES_GLIGAR
+        Species: SPECIES_GULPIN
         Form: 0
         Minimum Level: 43
         Maximum Level: 43
       Slot 11:
-        Species: SPECIES_KARRABLAST
+        Species: SPECIES_PINECO
         Form: 0
         Minimum Level: 43
         Maximum Level: 43
@@ -187,7 +187,7 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 39
         Maximum Level: 39
       Slot 11:
-        Species: SPECIES_AZUMARILL
+        Species: SPECIES_SMEARGLE
         Form: 0
         Minimum Level: 39
         Maximum Level: 39
