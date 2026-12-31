@@ -214,7 +214,7 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 60
         Maximum Level: 60
       Slot 4:
-        Species: SPECIES_STUNFISK
+        Species: SPECIES_SLOWPOKE
         Form: 0
         Minimum Level: 60
         Maximum Level: 60
@@ -513,7 +513,7 @@ ENCOUNTER_CONTAINER_1:
         Minimum Level: 60
         Maximum Level: 60
       Slot 4:
-        Species: SPECIES_STUNFISK
+        Species: SPECIES_SLOWPOKE
         Form: 0
         Minimum Level: 60
         Maximum Level: 60
@@ -812,7 +812,7 @@ ENCOUNTER_CONTAINER_2:
         Minimum Level: 60
         Maximum Level: 60
       Slot 4:
-        Species: SPECIES_STUNFISK
+        Species: SPECIES_SLOWPOKE
         Form: 0
         Minimum Level: 60
         Maximum Level: 60
@@ -1111,7 +1111,7 @@ ENCOUNTER_CONTAINER_3:
         Minimum Level: 50
         Maximum Level: 60
       Slot 4:
-        Species: SPECIES_STUNFISK
+        Species: SPECIES_SLOWPOKE
         Form: 0
         Minimum Level: 50
         Maximum Level: 60
