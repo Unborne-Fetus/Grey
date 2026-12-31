@@ -1,10 +1,10 @@
 SPECIES_VOLBEAT:
 - Base HP: 65
 - Base Attack: 73
-- Base Defense: 55
+- Base Defense: 75
 - Base Speed: 85
 - Base Special Attack: 47
-- Base Special Defense: 75
+- Base Special Defense: 85
 - Primary Type: TYPE_BUG
 - Secondary Type: TYPE_BUG
 - Capture Rate: 150
