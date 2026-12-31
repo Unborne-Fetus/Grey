@@ -167,10 +167,10 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 13
         Maximum Level: 13
       Slot 7:
-        Species: SPECIES_AUDINO
+        Species: SPECIES_MAGBY
         Form: 0
-        Minimum Level: 13
-        Maximum Level: 13
+        Minimum Level: 12
+        Maximum Level: 12
       Slot 8:
         Species: SPECIES_AUDINO
         Form: 0
