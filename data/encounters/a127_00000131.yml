@@ -60,7 +60,7 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 51
         Maximum Level: 51
       Slot 10:
-        Species: SPECIES_RUFFLET
+        Species: SPECIES_VULLABY
         Form: 0
         Minimum Level: 47
         Maximum Level: 47
@@ -121,7 +121,7 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 56
         Maximum Level: 56
       Slot 10:
-        Species: SPECIES_RUFFLET
+        Species: SPECIES_VULLABY
         Form: 0
         Minimum Level: 52
         Maximum Level: 52
