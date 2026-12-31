@@ -60,12 +60,12 @@ ENCOUNTER_CONTAINER_0:
         Minimum Level: 35
         Maximum Level: 35
       Slot 10:
-        Species: SPECIES_WOOBAT
+        Species: SPECIES_SPOINK
         Form: 0
-        Minimum Level: 35
-        Maximum Level: 35
+        Minimum Level: 31
+        Maximum Level: 31
       Slot 11:
-        Species: SPECIES_BOLDORE
+        Species: SPECIES_GRUMPIG
         Form: 0
         Minimum Level: 35
         Maximum Level: 35
